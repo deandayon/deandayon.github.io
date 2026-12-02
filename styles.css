@@ -25,13 +25,14 @@ h3 {
     text-align: center;
 }
 
-.backdrop {/* Dimensions of the backdrop image */
+/* .backdrop { 
     width: 75vw;
     height: 75vh;
     margin: auto;
-}
+}*/
 
-#backdrop-01 {
-    background-image: URL("images/room.jpg")/* Make sure to look for an image */;
+/* #backdrop-01 {
+    background-image: URL("images/room.jpg");
     background-size: cover;
-}
+} */
+

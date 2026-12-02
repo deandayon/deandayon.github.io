@@ -1,0 +1,2 @@
+let textIndex;
+showText(textIndex)
