@@ -21,7 +21,8 @@ nav {
 
 h3 {
     font-family: Arial, Helvetica, sans-serif;
-    stroke-color: blue;
+    font-size: 25px;
+    text-align: center;
 }
 
 .backdrop {/* Dimensions of the backdrop image */
