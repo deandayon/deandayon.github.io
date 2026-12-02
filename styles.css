@@ -25,6 +25,19 @@ h3 {
     text-align: center;
 }
 
+.slideshow-container {
+    width: 75%;
+    margin: auto;
+}
+
+.slide {
+    display: none;
+}
+
+.slide img {
+    width: 100%;
+}
+
 /* .backdrop { 
     width: 75vw;
     height: 75vh;

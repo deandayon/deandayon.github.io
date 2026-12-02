@@ -4,6 +4,7 @@
 <head>
     <meta charset="utf-8">
     <link rel="stylesheet" href="styles.css">
+    <script src="slideshow.js"></script>
     <title>Chapter 1</title>
 </head>
 
@@ -17,27 +18,31 @@
             <li><a>Chapter 4</a></li>
         </ul>
     </nav>
-
+    
     <main>
         <!-- <div class="backdrop" id="backdrop-01"></div>  -->
         <!--  If the background is dynamic, do I really need this here? (nope)  -->
         <h3>Chapter 1</h3>
         <!-- /* This is where I put the slides */ -->
         <div class="slideshow-container">
-            <div class="slideshow-content">
-                <img src="images/room.jpg" style="width: 75vw; height: 75vh; margin: auto; ;">
+            <div class="slide">
+                <img src="images/room.jpg">
                 <div class="progress-status">1 / 10</div>
             </div>
-
-            <div class="slideshow-content">
-                <img src="images/room.jpg" style="width: 75vw; height: 75vh; margin: auto; ;">
+            
+            <div class="slide">
+                <img src="images/room.jpg">
                 <div class="progress-status">2 / 10</div>
             </div>
-
-            <div class="slideshow-content">
-                <img src="images/room.jpg" style="width: 75vw; height: 75vh; margin: auto; ;">
+            
+            <div class="slide">
+                <img src="images/room.jpg">
                 <div class="progress-status">3 / 10</div>
             </div>
+        </div>
+        <div class="buttons-container">
+            <button id="button-prev">Previous</button>
+            <button id="button-next">Next</button>
         </div>
     </main>
 </body>
