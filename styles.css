@@ -19,7 +19,17 @@ nav {
     color: black;
 }
 
+h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
 h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+h4 {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 25px;
     text-align: center;
