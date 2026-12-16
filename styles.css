@@ -3,6 +3,8 @@ body {
     color: black;
 }
 
+
+
 .start-button-container {
     display: flex;
     flex-direction: row;
@@ -15,7 +17,8 @@ body {
 }
 
 nav {
-    background-color: gray;
+    border: 3px ridge black;
+    background-color: lightgray;
     color: black;
 }
 
@@ -46,23 +49,30 @@ h4 {
 
 .slide img {
     width: 100%;
+    border: 5px double turquoise;
 }
 
 .dark {
     background-color: black;
 }
 
-table, th, td{
-    border: 2px solid-gray;
+table {
+    width: 100%;
+    border-collapse: collapse;
 }
-/* .backdrop { 
-    width: 75vw;
-    height: 75vh;
-    margin: auto;
-}*/
 
-/* #backdrop-01 {
-    background-image: URL("images/room.jpg");
-    background-size: cover;
-} */
+th, td {
+    border: 5px ridge black; 
+    padding: 1em;
+    text-align: center;
+}
 
+@media screen and (prefers-color-scheme: dark) {
+    body {
+        background-color: black;
+        color: white;
+    }
+    th, td {
+        border-color: white;
+    }
+}

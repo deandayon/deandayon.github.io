@@ -12,7 +12,8 @@ window.addEventListener("DOMContentLoaded", function(){
     });
 });
 
-let darkModeOn = false;
+localStorage.getItem("darkModeOn");
+let darkModeOn = document.querySelector("darkModeOn");
 
 function lightAndDark(){
   let e = document.querySelector(body);
@@ -21,8 +22,6 @@ function lightAndDark(){
   e.classList.toggle('dark');
   localStorage.darkModeOn = localStorage.darkModeOn.getI
 }
-
-
 
 
 function showSlide(n) {
