@@ -48,6 +48,13 @@ h4 {
     width: 100%;
 }
 
+.dark {
+    background-color: black;
+}
+
+table, th, td{
+    border: 2px solid-gray;
+}
 /* .backdrop { 
     width: 75vw;
     height: 75vh;

@@ -12,6 +12,19 @@ window.addEventListener("DOMContentLoaded", function(){
     });
 });
 
+let darkModeOn = false;
+
+function lightAndDark(){
+  let e = document.querySelector(body);
+  e.classList.add('dark');
+  e.classList.delete('dark');
+  e.classList.toggle('dark');
+  localStorage.darkModeOn = localStorage.darkModeOn.getI
+}
+
+
+
+
 function showSlide(n) {
   let slides = document.getElementsByClassName("slide");
   if (n > slides.length) slideIndex = 1;
