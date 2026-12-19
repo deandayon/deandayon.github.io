@@ -11,6 +11,7 @@ window.addEventListener("DOMContentLoaded", function(){
         showSlide(slideIndex);
     });
 });
+window.addEventListener("DOMContentLoaded", domLoaded);
 
 function domLoaded() {
     // for dark mode toggle

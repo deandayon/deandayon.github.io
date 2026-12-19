@@ -83,7 +83,8 @@ body.dark {
     background-color: black;
     color: white;
 }
-th.dark, td.dark {
+
+body.dark th, body.dark td {
     border-color: white;
 }
 
