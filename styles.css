@@ -78,12 +78,12 @@ th, td {
     text-align: center;
 }
 
-@media screen and (prefers-color-scheme: dark) {
-    body {
-        background-color: black;
-        color: white;
-    }
-    th, td {
-        border-color: white;
-    }
+
+body.dark {
+    background-color: black;
+    color: white;
 }
+th.dark, td.dark {
+    border-color: white;
+}
+

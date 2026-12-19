@@ -12,11 +12,9 @@ window.addEventListener("DOMContentLoaded", function(){
     });
 });
 
-localStorage.getItem("darkModeOn");
-let darkModeOn = document.querySelector("darkModeOn");
-
-
-let darkModeCheckbox = document.querySelector(`#darkMode`);
+function domLoaded() {
+    // for dark mode toggle
+    let darkModeCheckbox = document.querySelector(`#darkMode`);
     let mqDarkMode = window.matchMedia(`(prefers-color-scheme: dark)`);
     if (darkModeCheckbox !== null) {
         // if local preference already exists, then use that,
@@ -42,6 +40,7 @@ let darkModeCheckbox = document.querySelector(`#darkMode`);
             localStorage.setItem("darkMode", darkModeCheckbox.checked);
         }
     }
+}
 
 function showSlide(n) {
   let slides = document.getElementsByClassName("slide");
